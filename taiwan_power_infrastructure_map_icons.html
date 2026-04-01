@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c5fb837b0c8782803cb34b5b821a6925 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c5fb837b0c8782803cb34b5b821a6925" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c5fb837b0c8782803cb34b5b821a6925 = L.map(
+                "map_c5fb837b0c8782803cb34b5b821a6925",
+                {
+                    center: [23.7, 120.9],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 7,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f697968fae89f3ad4245f24c83f51716 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
+            );
+        
+    
+            tile_layer_f697968fae89f3ad4245f24c83f51716.addTo(map_c5fb837b0c8782803cb34b5b821a6925);
+        
+    
+            var marker_cluster_89ebd689a6a474dfdbed138da7d06df7 = L.markerClusterGroup(
+                {}
+            );
+        
+    
+            var marker_f2d6fedc3ceb6900d16ed21a94e4c8f7 = L.marker(
+                [25.0261, 121.0472],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_cf3c230c678812405c3a85f85af23e77 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_f2d6fedc3ceb6900d16ed21a94e4c8f7.setIcon(icon_cf3c230c678812405c3a85f85af23e77);
+        
+    
+        var popup_7677947fa6a540a7d69dc96083fece95 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c9462095f5c930decb56b6ccf615b04c = $(`<div id="html_c9462095f5c930decb56b6ccf615b04c" style="width: 100.0%; height: 100.0%;">     <b>Dah-Tarn (Tatan)</b><br>     Type: Gas<br>     Capacity (MW): 4380.0<br>     Largest gas plant     </div>`)[0];
+                popup_7677947fa6a540a7d69dc96083fece95.setContent(html_c9462095f5c930decb56b6ccf615b04c);
+            
+        
+
+        marker_f2d6fedc3ceb6900d16ed21a94e4c8f7.bindPopup(popup_7677947fa6a540a7d69dc96083fece95)
+        ;
+
+        
+    
+    
+            marker_f2d6fedc3ceb6900d16ed21a94e4c8f7.bindTooltip(
+                `<div>
+                     Dah-Tarn (Tatan)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7676e6f5c5f60be83d26ac3c831b77b3 = L.marker(
+                [22.8572, 120.1972],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_55987819e3af814d37f387ca192d264d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_7676e6f5c5f60be83d26ac3c831b77b3.setIcon(icon_55987819e3af814d37f387ca192d264d);
+        
+    
+        var popup_a367839e5bfe8093beaadbde5a86e839 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a553b5045a65a972d0ff7baa86210e2a = $(`<div id="html_a553b5045a65a972d0ff7baa86210e2a" style="width: 100.0%; height: 100.0%;">     <b>Hsinta (gas)</b><br>     Type: Gas<br>     Capacity (MW): 2410.0<br>          </div>`)[0];
+                popup_a367839e5bfe8093beaadbde5a86e839.setContent(html_a553b5045a65a972d0ff7baa86210e2a);
+            
+        
+
+        marker_7676e6f5c5f60be83d26ac3c831b77b3.bindPopup(popup_a367839e5bfe8093beaadbde5a86e839)
+        ;
+
+        
+    
+    
+            marker_7676e6f5c5f60be83d26ac3c831b77b3.bindTooltip(
+                `<div>
+                     Hsinta (gas)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_aa29c4e30d3d055434ae7e6458617f0b = L.marker(
+                [25.1208, 121.2975],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_440d3af7363a85afb6b3b2d00ccc81de = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_aa29c4e30d3d055434ae7e6458617f0b.setIcon(icon_440d3af7363a85afb6b3b2d00ccc81de);
+        
+    
+        var popup_90176c43a3a6c00fed4520331b5e4543 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_62a2aae500868eb54bb98ab497e9e2fe = $(`<div id="html_62a2aae500868eb54bb98ab497e9e2fe" style="width: 100.0%; height: 100.0%;">     <b>Linkou (gas)</b><br>     Type: Gas<br>     Capacity (MW): 300.0<br>          </div>`)[0];
+                popup_90176c43a3a6c00fed4520331b5e4543.setContent(html_62a2aae500868eb54bb98ab497e9e2fe);
+            
+        
+
+        marker_aa29c4e30d3d055434ae7e6458617f0b.bindPopup(popup_90176c43a3a6c00fed4520331b5e4543)
+        ;
+
+        
+    
+    
+            marker_aa29c4e30d3d055434ae7e6458617f0b.bindTooltip(
+                `<div>
+                     Linkou (gas)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_49931b305e1f46bd0fd2945f7c76bad1 = L.marker(
+                [24.1272, 120.4336],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_be1091747570f297f340752b49e6aa18 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_49931b305e1f46bd0fd2945f7c76bad1.setIcon(icon_be1091747570f297f340752b49e6aa18);
+        
+    
+        var popup_45b8b454d4e4975a790892d7d2f84352 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_e6afe14f068133bc86c9fa7a1ab515c3 = $(`<div id="html_e6afe14f068133bc86c9fa7a1ab515c3" style="width: 100.0%; height: 100.0%;">     <b>Star Buck (XingNeng)</b><br>     Type: Gas<br>     Capacity (MW): 490.0<br>          </div>`)[0];
+                popup_45b8b454d4e4975a790892d7d2f84352.setContent(html_e6afe14f068133bc86c9fa7a1ab515c3);
+            
+        
+
+        marker_49931b305e1f46bd0fd2945f7c76bad1.bindPopup(popup_45b8b454d4e4975a790892d7d2f84352)
+        ;
+
+        
+    
+    
+            marker_49931b305e1f46bd0fd2945f7c76bad1.bindTooltip(
+                `<div>
+                     Star Buck (XingNeng)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_69faa2e9d47060cf059c9e4e5c1733c3 = L.marker(
+                [24.208, 120.5485],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_41fdbc2603589b0d5e9e109f3ffba655 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_69faa2e9d47060cf059c9e4e5c1733c3.setIcon(icon_41fdbc2603589b0d5e9e109f3ffba655);
+        
+    
+        var popup_8418d349b1586f0df86f706e6124ff5d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1c5f1df79d83b1242d0b81b5667be76e = $(`<div id="html_1c5f1df79d83b1242d0b81b5667be76e" style="width: 100.0%; height: 100.0%;">     <b>Taichung (gas)</b><br>     Type: Gas<br>     Capacity (MW): 288.0<br>          </div>`)[0];
+                popup_8418d349b1586f0df86f706e6124ff5d.setContent(html_1c5f1df79d83b1242d0b81b5667be76e);
+            
+        
+
+        marker_69faa2e9d47060cf059c9e4e5c1733c3.bindPopup(popup_8418d349b1586f0df86f706e6124ff5d)
+        ;
+
+        
+    
+    
+            marker_69faa2e9d47060cf059c9e4e5c1733c3.bindTooltip(
+                `<div>
+                     Taichung (gas)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0a780cd1ca5ab825b8b165c500d72448 = L.marker(
+                [22.553, 120.339],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_9a8aa637e7fb4ec7dfaf60b2037cd383 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_0a780cd1ca5ab825b8b165c500d72448.setIcon(icon_9a8aa637e7fb4ec7dfaf60b2037cd383);
+        
+    
+        var popup_1f087a6d6871d591df7ab34976be59e9 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_95f63429f702088495a60d276be13b3f = $(`<div id="html_95f63429f702088495a60d276be13b3f" style="width: 100.0%; height: 100.0%;">     <b>Talin (gas)</b><br>     Type: Gas<br>     Capacity (MW): 550.0<br>          </div>`)[0];
+                popup_1f087a6d6871d591df7ab34976be59e9.setContent(html_95f63429f702088495a60d276be13b3f);
+            
+        
+
+        marker_0a780cd1ca5ab825b8b165c500d72448.bindPopup(popup_1f087a6d6871d591df7ab34976be59e9)
+        ;
+
+        
+    
+    
+            marker_0a780cd1ca5ab825b8b165c500d72448.bindTooltip(
+                `<div>
+                     Talin (gas)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_598416047e157ae5b2d680f484d81ef2 = L.marker(
+                [24.4899, 120.6712],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_dceadeffead5f3698d0f7be88865f655 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "fire", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_598416047e157ae5b2d680f484d81ef2.setIcon(icon_dceadeffead5f3698d0f7be88865f655);
+        
+    
+        var popup_926e6853cf3fccc4a0fc29b26bae2742 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_54421cfdafa45706b0da8dfe69562000 = $(`<div id="html_54421cfdafa45706b0da8dfe69562000" style="width: 100.0%; height: 100.0%;">     <b>Tunghsiao</b><br>     Type: Gas<br>     Capacity (MW): 1785.0<br>     Commissioned 1983     </div>`)[0];
+                popup_926e6853cf3fccc4a0fc29b26bae2742.setContent(html_54421cfdafa45706b0da8dfe69562000);
+            
+        
+
+        marker_598416047e157ae5b2d680f484d81ef2.bindPopup(popup_926e6853cf3fccc4a0fc29b26bae2742)
+        ;
+
+        
+    
+    
+            marker_598416047e157ae5b2d680f484d81ef2.bindTooltip(
+                `<div>
+                     Tunghsiao
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_79a37f5900613ae13d4a7a3697daf9ac = L.marker(
+                [25.16082666121989, 121.73626429114944],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_a229dd705c51ed9c6d5450fabb888225 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_79a37f5900613ae13d4a7a3697daf9ac.setIcon(icon_a229dd705c51ed9c6d5450fabb888225);
+        
+    
+        var popup_9b1ab23f4531f5de6cd4043193e4ef8a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_bf0527c02c41a58a1ab4cb37252042f5 = $(`<div id="html_bf0527c02c41a58a1ab4cb37252042f5" style="width: 100.0%; height: 100.0%;">     <b>Keelung LNG Terminal</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     TPC operated     </div>`)[0];
+                popup_9b1ab23f4531f5de6cd4043193e4ef8a.setContent(html_bf0527c02c41a58a1ab4cb37252042f5);
+            
+        
+
+        marker_79a37f5900613ae13d4a7a3697daf9ac.bindPopup(popup_9b1ab23f4531f5de6cd4043193e4ef8a)
+        ;
+
+        
+    
+    
+            marker_79a37f5900613ae13d4a7a3697daf9ac.bindTooltip(
+                `<div>
+                     Keelung LNG Terminal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_02447b3848b721813b1c15bee79161f5 = L.marker(
+                [25.045106592881837, 121.06114578226509],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_dc3e3f8acfe1619d2ce617a0f3dc5ec8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_02447b3848b721813b1c15bee79161f5.setIcon(icon_dc3e3f8acfe1619d2ce617a0f3dc5ec8);
+        
+    
+        var popup_b1f312923e4e0ee9d1e682451980553e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_eb7da3fa39a33f3ca7a1aee46a8d30c7 = $(`<div id="html_eb7da3fa39a33f3ca7a1aee46a8d30c7" style="width: 100.0%; height: 100.0%;">     <b>Taoyuan LNG Terminal</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     Under construction; +320,000 CBM in 2025     </div>`)[0];
+                popup_b1f312923e4e0ee9d1e682451980553e.setContent(html_eb7da3fa39a33f3ca7a1aee46a8d30c7);
+            
+        
+
+        marker_02447b3848b721813b1c15bee79161f5.bindPopup(popup_b1f312923e4e0ee9d1e682451980553e)
+        ;
+
+        
+    
+    
+            marker_02447b3848b721813b1c15bee79161f5.bindTooltip(
+                `<div>
+                     Taoyuan LNG Terminal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_753b9e6155eb494cdd761965a09b6510 = L.marker(
+                [24.253053207323383, 120.49711891031028],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_36c14b5b152f3fbc43829d0945aa83f0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_753b9e6155eb494cdd761965a09b6510.setIcon(icon_36c14b5b152f3fbc43829d0945aa83f0);
+        
+    
+        var popup_89d03afa6776eb7be27578488ce1b116 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_13dd5134a28c7c1ba6a59d015c85a582 = $(`<div id="html_13dd5134a28c7c1ba6a59d015c85a582" style="width: 100.0%; height: 100.0%;">     <b>Taichung LNG Terminal (CPC)</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     Operational; expansion underway     </div>`)[0];
+                popup_89d03afa6776eb7be27578488ce1b116.setContent(html_13dd5134a28c7c1ba6a59d015c85a582);
+            
+        
+
+        marker_753b9e6155eb494cdd761965a09b6510.bindPopup(popup_89d03afa6776eb7be27578488ce1b116)
+        ;
+
+        
+    
+    
+            marker_753b9e6155eb494cdd761965a09b6510.bindTooltip(
+                `<div>
+                     Taichung LNG Terminal (CPC)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9073ee549dc18007e5f8eb550904a831 = L.marker(
+                [24.23614373214751, 120.47098806206766],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_a9dd49f13238215dd7c942a48d39e87c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_9073ee549dc18007e5f8eb550904a831.setIcon(icon_a9dd49f13238215dd7c942a48d39e87c);
+        
+    
+        var popup_572ea9050c948268d906ded9f1d62ea4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a1362210a337ec7d03b180fd056420a4 = $(`<div id="html_a1362210a337ec7d03b180fd056420a4" style="width: 100.0%; height: 100.0%;">     <b>Taichung LNG Terminal (TPC)</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     Planned terminal (5 tanks)     </div>`)[0];
+                popup_572ea9050c948268d906ded9f1d62ea4.setContent(html_a1362210a337ec7d03b180fd056420a4);
+            
+        
+
+        marker_9073ee549dc18007e5f8eb550904a831.bindPopup(popup_572ea9050c948268d906ded9f1d62ea4)
+        ;
+
+        
+    
+    
+            marker_9073ee549dc18007e5f8eb550904a831.bindTooltip(
+                `<div>
+                     Taichung LNG Terminal (TPC)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_de1b5d2097d53d18853b3589cf573c78 = L.marker(
+                [23.76144972393909, 120.16749642053308],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_cd9dbb98e930035a8de06098d3b1c8db = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_de1b5d2097d53d18853b3589cf573c78.setIcon(icon_cd9dbb98e930035a8de06098d3b1c8db);
+        
+    
+        var popup_a677577b9c47a4d9e190c9f828e3ec6e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8367558a0aeea79f7a82b8b32fff5535 = $(`<div id="html_8367558a0aeea79f7a82b8b32fff5535" style="width: 100.0%; height: 100.0%;">     <b>Mailiao LNG Terminal</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     Planned; start 2028     </div>`)[0];
+                popup_a677577b9c47a4d9e190c9f828e3ec6e.setContent(html_8367558a0aeea79f7a82b8b32fff5535);
+            
+        
+
+        marker_de1b5d2097d53d18853b3589cf573c78.bindPopup(popup_a677577b9c47a4d9e190c9f828e3ec6e)
+        ;
+
+        
+    
+    
+            marker_de1b5d2097d53d18853b3589cf573c78.bindTooltip(
+                `<div>
+                     Mailiao LNG Terminal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_82e5921aaec445ae0e48720ec7d8f777 = L.marker(
+                [22.80945808813444, 120.20501762520782],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_61e4dd95aba38b371329528d0d8ef73b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_82e5921aaec445ae0e48720ec7d8f777.setIcon(icon_61e4dd95aba38b371329528d0d8ef73b);
+        
+    
+        var popup_669ca4dd1ffa045f67f6eff0da5261e5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_16cafdbab3f9cde44ec84ada349e10bf = $(`<div id="html_16cafdbab3f9cde44ec84ada349e10bf" style="width: 100.0%; height: 100.0%;">     <b>Yong-an LNG Terminal</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     Operational; 690,000 CBM     </div>`)[0];
+                popup_669ca4dd1ffa045f67f6eff0da5261e5.setContent(html_16cafdbab3f9cde44ec84ada349e10bf);
+            
+        
+
+        marker_82e5921aaec445ae0e48720ec7d8f777.bindPopup(popup_669ca4dd1ffa045f67f6eff0da5261e5)
+        ;
+
+        
+    
+    
+            marker_82e5921aaec445ae0e48720ec7d8f777.bindTooltip(
+                `<div>
+                     Yong-an LNG Terminal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9bcada899237e4a3f4fd409e99f82f1f = L.marker(
+                [22.517885320722016, 120.3155322707846],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_8e14e99b8fd22f7663ebf9bc890097c0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "cloud", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_9bcada899237e4a3f4fd409e99f82f1f.setIcon(icon_8e14e99b8fd22f7663ebf9bc890097c0);
+        
+    
+        var popup_031e9220303016ff1b056ebddbbf35e7 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_fd0c806822c4828804aeb1477745718b = $(`<div id="html_fd0c806822c4828804aeb1477745718b" style="width: 100.0%; height: 100.0%;">     <b>Kaohsiung LNG Terminal</b><br>     Type: LNG<br>     Capacity (MW): nan<br>     Planned; start 2031     </div>`)[0];
+                popup_031e9220303016ff1b056ebddbbf35e7.setContent(html_fd0c806822c4828804aeb1477745718b);
+            
+        
+
+        marker_9bcada899237e4a3f4fd409e99f82f1f.bindPopup(popup_031e9220303016ff1b056ebddbbf35e7)
+        ;
+
+        
+    
+    
+            marker_9bcada899237e4a3f4fd409e99f82f1f.bindTooltip(
+                `<div>
+                     Kaohsiung LNG Terminal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a4a4d39d3b2964493b4da23ec041ffab = L.marker(
+                [25.2028, 121.6625],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_62826aa52cddc022bdfb66f1ae0c8f60 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "radiation", "iconColor": "white", "markerColor": "purple", "prefix": "fa"}
+            );
+            marker_a4a4d39d3b2964493b4da23ec041ffab.setIcon(icon_62826aa52cddc022bdfb66f1ae0c8f60);
+        
+    
+        var popup_ae59b96124ba1c395f36f0b59291a33d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_261e84c1c8763d6f94478e4a2ea08431 = $(`<div id="html_261e84c1c8763d6f94478e4a2ea08431" style="width: 100.0%; height: 100.0%;">     <b>Kuosheng Nuclear Power Plant</b><br>     Type: Nuclear<br>     Capacity (MW): 2040.0<br>          </div>`)[0];
+                popup_ae59b96124ba1c395f36f0b59291a33d.setContent(html_261e84c1c8763d6f94478e4a2ea08431);
+            
+        
+
+        marker_a4a4d39d3b2964493b4da23ec041ffab.bindPopup(popup_ae59b96124ba1c395f36f0b59291a33d)
+        ;
+
+        
+    
+    
+            marker_a4a4d39d3b2964493b4da23ec041ffab.bindTooltip(
+                `<div>
+                     Kuosheng Nuclear Power Plant
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_aa7328fcf2a4878be0077e7c6025b250 = L.marker(
+                [21.9583, 120.7514],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_a9f3bbd369c79d25b72588d6d99d1e3c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "radiation", "iconColor": "white", "markerColor": "purple", "prefix": "fa"}
+            );
+            marker_aa7328fcf2a4878be0077e7c6025b250.setIcon(icon_a9f3bbd369c79d25b72588d6d99d1e3c);
+        
+    
+        var popup_d99f002a4826acb6595dcff44e0863a7 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a30969aa605c76ef621f4387ced9b79c = $(`<div id="html_a30969aa605c76ef621f4387ced9b79c" style="width: 100.0%; height: 100.0%;">     <b>Maanshan Nuclear Power Plant</b><br>     Type: Nuclear<br>     Capacity (MW): 1902.0<br>          </div>`)[0];
+                popup_d99f002a4826acb6595dcff44e0863a7.setContent(html_a30969aa605c76ef621f4387ced9b79c);
+            
+        
+
+        marker_aa7328fcf2a4878be0077e7c6025b250.bindPopup(popup_d99f002a4826acb6595dcff44e0863a7)
+        ;
+
+        
+    
+    
+            marker_aa7328fcf2a4878be0077e7c6025b250.bindTooltip(
+                `<div>
+                     Maanshan Nuclear Power Plant
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1156f1ba24f5318c29519625658c17a4 = L.marker(
+                [25.219, 12.15527],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_414c87ec9a8e59f3aebd30ad17c49b6a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "radiation", "iconColor": "white", "markerColor": "purple", "prefix": "fa"}
+            );
+            marker_1156f1ba24f5318c29519625658c17a4.setIcon(icon_414c87ec9a8e59f3aebd30ad17c49b6a);
+        
+    
+        var popup_9877e77fdcd56cff9be36e375a1b3b7b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8188809fc338e4fea6a4e9c5a5eabc42 = $(`<div id="html_8188809fc338e4fea6a4e9c5a5eabc42" style="width: 100.0%; height: 100.0%;">     <b>Lungmen Nuclear Power Plant</b><br>     Type: Nuclear<br>     Capacity (MW): 2700.0<br>          </div>`)[0];
+                popup_9877e77fdcd56cff9be36e375a1b3b7b.setContent(html_8188809fc338e4fea6a4e9c5a5eabc42);
+            
+        
+
+        marker_1156f1ba24f5318c29519625658c17a4.bindPopup(popup_9877e77fdcd56cff9be36e375a1b3b7b)
+        ;
+
+        
+    
+    
+            marker_1156f1ba24f5318c29519625658c17a4.bindTooltip(
+                `<div>
+                     Lungmen Nuclear Power Plant
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_71f111d8257077e8d3ed1140a4c0c865 = L.marker(
+                [24.6123, 121.637],
+                {}
+            ).addTo(marker_cluster_89ebd689a6a474dfdbed138da7d06df7);
+        
+    
+            var icon_08eb9d660b2b7200b042287092c82a24 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "leaf", "iconColor": "white", "markerColor": "darkgreen", "prefix": "fa"}
+            );
+            marker_71f111d8257077e8d3ed1140a4c0c865.setIcon(icon_08eb9d660b2b7200b042287092c82a24);
+        
+    
+        var popup_976e4cd7a0bb4017337abf643e773ee3 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_09b694fafa0c167bc1bc4816286c31bb = $(`<div id="html_09b694fafa0c167bc1bc4816286c31bb" style="width: 100.0%; height: 100.0%;">     <b>Qingshui Geothermal</b><br>     Type: Geothermal<br>     Capacity (MW): 4.2<br>     Demonstration geothermal plant     </div>`)[0];
+                popup_976e4cd7a0bb4017337abf643e773ee3.setContent(html_09b694fafa0c167bc1bc4816286c31bb);
+            
+        
+
+        marker_71f111d8257077e8d3ed1140a4c0c865.bindPopup(popup_976e4cd7a0bb4017337abf643e773ee3)
+        ;
+
+        
+    
+    
+            marker_71f111d8257077e8d3ed1140a4c0c865.bindTooltip(
+                `<div>
+                     Qingshui Geothermal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            marker_cluster_89ebd689a6a474dfdbed138da7d06df7.addTo(map_c5fb837b0c8782803cb34b5b821a6925);
+        
+</script>
+</html>
